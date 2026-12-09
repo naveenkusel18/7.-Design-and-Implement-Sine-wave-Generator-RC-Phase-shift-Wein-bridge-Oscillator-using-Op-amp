@@ -65,17 +65,22 @@ Rf = 15K *2=30KΩ
 
   **CIRCUIT DIAGRAM**
 
+<img width="1116" height="882" alt="image" src="https://github.com/user-attachments/assets/c85f0469-aa87-4b71-94bf-939e1ef6d819" />
+
+<img width="1122" height="845" alt="image" src="https://github.com/user-attachments/assets/70abd79a-eef1-41d9-9b4a-cd6c2ced72f2" />
 
   **MODEL GRAPH:**
 
+<img width="1280" height="755" alt="image" src="https://github.com/user-attachments/assets/30b79d90-e366-4bcd-8423-a901b57d798c" />
+
+GRAPH
+<img width="981" height="1280" alt="image" src="https://github.com/user-attachments/assets/5434d938-29f9-4420-bd39-6ca611109299" />
 
   **TABULATION:**
  
+<img width="1280" height="638" alt="image" src="https://github.com/user-attachments/assets/6a6ab186-c7b3-4654-9fbc-f559d9ab1920" />
 
-
-
+<img width="1280" height="580" alt="image" src="https://github.com/user-attachments/assets/c09444ff-caa9-4f94-b498-a5a37d037a5c" />
 
 **RESULT:**
 Thus a RC Phase Shift and Wien Bridge oscillators designed and tested using op-amp IC 741.
- 
-
